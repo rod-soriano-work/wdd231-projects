@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Timbuktu Tech Hub",
+    "address": "123 Market Street, Timbuktu, Mali",
+    "phone": "+223 2021 0123",
+    "website": "https://www.timbuktutech.com",
+    "image": "tech-hub.jpg",
+    "membership": 3,
+    "description": "Technology and software development services"
+  },
+  {
+    "id": 2,
+    "name": "Desert Gold Trading Company",
+    "address": "456 Caravan Road, Timbuktu, Mali",
+    "phone": "+223 2021 0456",
+    "website": "https://www.desertgold.com",
+    "image": "trading-company.jpg",
+    "membership": 2,
+    "description": "Import and export of traditional goods"
+  },
+  {
+    "id": 3,
+    "name": "Sahara Hospitality Group",
+    "address": "789 Oasis Avenue, Timbuktu, Mali",
+    "phone": "+223 2021 0789",
+    "website": "https://www.saharahospitality.com",
+    "image": "hospitality.jpg",
+    "membership": 2,
+    "description": "Hotels and tourism services"
+  },
+  {
+    "id": 4,
+    "name": "Mali Fresh Foods",
+    "address": "321 Market Square, Timbuktu, Mali",
+    "phone": "+223 2021 0321",
+    "website": "https://www.malifreshfoods.com",
+    "image": "fresh-foods.jpg",
+    "membership": 1,
+    "description": "Organic food production and distribution"
+  },
+  {
+    "id": 5,
+    "name": "Timbuktu Educational Services",
+    "address": "654 Learning Lane, Timbuktu, Mali",
+    "phone": "+223 2021 0654",
+    "website": "https://www.timbuktuschool.com",
+    "image": "education.jpg",
+    "membership": 3,
+    "description": "Professional training and education programs"
+  },
+  {
+    "id": 6,
+    "name": "Ancient Craft Artisans",
+    "address": "987 Artist Boulevard, Timbuktu, Mali",
+    "phone": "+223 2021 0987",
+    "website": "https://www.ancientcrafts.com",
+    "image": "artisans.jpg",
+    "membership": 1,
+    "description": "Traditional crafts and handmade goods"
+  },
+  {
+    "id": 7,
+    "name": "River Bank Financial Services",
+    "address": "159 Finance Street, Timbuktu, Mali",
+    "phone": "+223 2021 1597",
+    "website": "https://www.riverbankfinancial.com",
+    "image": "financial.jpg",
+    "membership": 2,
+    "description": "Banking and financial consulting services"
+  }
+]

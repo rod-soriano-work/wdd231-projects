@@ -1,0 +1,106 @@
+/* Larger Screen CSS - Tablet and Desktop */
+
+@media (min-width: 768px) {
+  
+  /* Header Layout */
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+  }
+
+  header img {
+    max-width: 100px;
+  }
+
+  /* Navigation */
+  nav ul {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  nav a {
+    padding: 0.5rem 1rem;
+  }
+
+  /* Main Content */
+  main h1 {
+    font-size: 2rem;
+    padding: 2rem;
+  }
+
+  /* Toggle Buttons */
+  .toggle-view {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .toggle-view button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* Directory Grid */
+  #directory {
+    margin: 2rem;
+    gap: 2rem;
+  }
+
+  .grid-view {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .list-view {
+    grid-template-columns: 1fr;
+  }
+
+  /* Member Card */
+  .member-card {
+    flex-direction: row;
+    padding: 1.5rem;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  .member-card img {
+    min-width: 150px;
+    max-width: 150px;
+    height: auto;
+  }
+
+  /* Footer */
+  footer {
+    padding: 2rem 1rem;
+  }
+
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 2rem;
+  }
+
+}
+
+@media (min-width: 1024px) {
+
+  /* Header */
+  header {
+    padding: 2rem 3rem;
+  }
+
+  /* Directory Grid */
+  .grid-view {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #directory {
+    margin: 2rem 3rem;
+  }
+
+  /* Main */
+  main h1 {
+    padding: 2.5rem;
+  }
+
+}

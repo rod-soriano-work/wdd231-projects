@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Timbuktu Chamber of Commerce - Business Directory of local member companies and businesses" />
+  <meta name="author" content="Your Name - WDD 231" />
+  <title>Business Directory - Timbuktu Chamber of Commerce</title>
+  
+  <!-- Facebook Meta Tags -->
+  <meta property="og:title" content="Timbuktu Chamber of Commerce - Business Directory" />
+  <meta property="og:description" content="Discover local member businesses in Timbuktu Chamber of Commerce directory" />
+  <meta property="og:image" content="images/chamber-og.jpg" />
+  <meta property="og:url" content="https://yourwebsite.com/chamber/directory.html" />
+  
+  <link rel="stylesheet" href="styles/small.css" />
+  <link rel="stylesheet" href="styles/larger.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+
+<body>
+  <header>
+    <div>
+      <img src="images/logo.png" alt="Timbuktu Chamber logo" class="logo" />
+    </div>
+    <div class="header-menu">
+      <nav>
+        <ul class="nav-links">
+          <a href="#">Directory</a>
+          <a href="#">Join</a>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Business Directory</h1>
+
+    <div class="toggle-view">
+      <button id="gridBtn">Grid View</button>
+      <button id="listBtn">List View</button>
+    </div>
+
+    <div id="directory" class="grid-view"></div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-contact">
+        <p><strong>Timbuktu Chamber of Commerce</strong></p>
+        <p>Phone: +223 2021 2021</p>
+        <p>Email: info@timbuktu-chamber.com</p>
+      </div>
+      <div class="footer-info">
+        <p>&copy; <span id="year"></span> Timbuktu Chamber of Commerce</p>
+        <p>Your Name - WDD 231</p>
+        <p>Last Updated: <span id="lastModified"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+
+</html>
